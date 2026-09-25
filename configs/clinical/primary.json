@@ -1,0 +1,65 @@
+{
+  "description": "Three seeds and two query arms, each with untrained and 32/64/128-update endpoints.",
+  "cells": [
+    {
+      "seed": 101,
+      "optimizer_seed": 101,
+      "arm": "base",
+      "steps": [
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "seed": 101,
+      "optimizer_seed": 101,
+      "arm": "envelope",
+      "steps": [
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "seed": 202,
+      "optimizer_seed": 202,
+      "arm": "base",
+      "steps": [
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "seed": 202,
+      "optimizer_seed": 202,
+      "arm": "envelope",
+      "steps": [
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "seed": 303,
+      "optimizer_seed": 303,
+      "arm": "base",
+      "steps": [
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "seed": 303,
+      "optimizer_seed": 303,
+      "arm": "envelope",
+      "steps": [
+        32,
+        64,
+        128
+      ]
+    }
+  ]
+}

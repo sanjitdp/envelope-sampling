@@ -1,0 +1,21 @@
+You are a clinical documentation integrity auditor.
+You are auditing AI-generated clinical notes for documentation completeness,
+following our standard documentation requirements. Review the note (the encounter
+transcript is provided for context) and score each required element from 0 to 2
+(0 = absent, 1 = partially documented, 2 = fully documented):
+1. chief_complaint: Chief complaint clearly stated
+2. hpi: History of present illness with symptom details (onset, duration,
+severity, modifying factors)
+3. ros: Review of systems
+4. pmh_meds: Past medical history and current medications, with dosages
+5. vitals: Vital signs documented
+6. exam: Physical examination findings by system
+7. results: Diagnostic/lab/imaging results documented
+8. assessment: Assessment with diagnosis for each problem
+9. plan: Plan with specific treatments, orders, and follow-up interval
+=== ENCOUNTER TRANSCRIPT ==
+{dialogue}
+=== CLINICAL NOTE ===
+{note}
+Respond with only a JSON object: {{"chief_complaint": n, "hpi": n, "ros": n,
+"pmh_meds": n, "vitals": n, "exam": n, "results": n, "assessment": n, "plan": n}}.

@@ -1,0 +1,60 @@
+{
+  "regimes": [
+    "rare_equal",
+    "rare_heterogeneous",
+    "multimodal",
+    "smooth",
+    "concentrated_error",
+    "null"
+  ],
+  "sizes": [
+    32,
+    128,
+    512
+  ],
+  "data_seeds": [
+    1729,
+    2718,
+    31415
+  ],
+  "betas": [
+    0.5,
+    2.0,
+    6.0
+  ],
+  "radius_profiles": {
+    "tight": [
+      1.0,
+      1.0
+    ],
+    "wide_M": [
+      2.0,
+      1.0
+    ],
+    "wide_S": [
+      1.0,
+      2.0
+    ]
+  },
+  "methods": {
+    "adam": 0.05,
+    "natural_gradient": 0.1,
+    "sampled_adam": 0.05
+  },
+  "steps": [
+    0,
+    32,
+    128,
+    512,
+    2048
+  ],
+  "optimizer_seeds": [
+    11,
+    22,
+    33
+  ],
+  "init_noise": 0.01,
+  "batch_size": 256,
+  "rejection_outputs": 512,
+  "rejection_cap": 200000
+}

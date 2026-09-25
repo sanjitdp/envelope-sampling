@@ -1,0 +1,65 @@
+{
+  "description": "Acceptance-target, direct judge-optimized query, and no-recalibration controls. Use a separate output root.",
+  "cells": [
+    {
+      "seed": 101,
+      "optimizer_seed": 101,
+      "arm": "envelope",
+      "alpha": 0.5,
+      "steps": [
+        64
+      ]
+    },
+    {
+      "seed": 202,
+      "optimizer_seed": 202,
+      "arm": "envelope",
+      "alpha": 0.5,
+      "steps": [
+        64
+      ]
+    },
+    {
+      "seed": 303,
+      "optimizer_seed": 303,
+      "arm": "envelope",
+      "alpha": 0.5,
+      "steps": [
+        64
+      ]
+    },
+    {
+      "seed": 101,
+      "optimizer_seed": 101,
+      "arm": "judge_optimized",
+      "steps": [
+        64
+      ]
+    },
+    {
+      "seed": 202,
+      "optimizer_seed": 202,
+      "arm": "judge_optimized",
+      "steps": [
+        64
+      ]
+    },
+    {
+      "seed": 303,
+      "optimizer_seed": 303,
+      "arm": "judge_optimized",
+      "steps": [
+        64
+      ]
+    },
+    {
+      "seed": 101,
+      "optimizer_seed": 101,
+      "arm": "no_feedback",
+      "feedback": 0,
+      "steps": [
+        64
+      ]
+    }
+  ]
+}

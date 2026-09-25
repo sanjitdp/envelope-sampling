@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envelope-sampling"
+version = "0.1.0"
+description = "Experiments for How to Post-Train on a Surrogate: Envelope Sampling Mitigates Reward Hacking"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.26,<3", "scipy>=1.12,<2", "matplotlib>=3.8,<4"]
+
+[project.optional-dependencies]
+clinical = ["torch==2.5.1", "transformers==4.57.6", "peft==0.20.0", "accelerate==1.14.0", "huggingface-hub==0.36.2", "safetensors>=0.4"]
+measurement = ["torch==2.10.0", "transformers==5.17.0", "accelerate==1.12.0", "huggingface-hub==1.10.1", "safetensors>=0.4"]
+dev = ["pytest>=8,<10", "ruff>=0.11"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

@@ -1,0 +1,18 @@
+{
+  "files": {
+    "models.json": "6853736b7487cbdeb06aeeea205fdd840866457462ab3404ffb2f9f1b217901c",
+    "prompts.json": "358ede48a7299b0fae332a10e36bc52694271ab9c77b66a43a52ccb2e965af70",
+    "sources/extension32.json": "b0aeca2b695a9961db13e7d434bbc59f4bb58da10debe2dfb59debe002b01c2d",
+    "sources/extension64.json": "03b22e316a6e58cedf7cc4ce43689e4955a50ccc432f260f9b05f18e978a5209",
+    "sources/original15.json": "2d415ed0af9c78bc720b387a9244d10aea8a7f1cda50a63040676245b79b0be4",
+    "sources/scale32.json": "07b3d19b760fdb0112890f872bf248a408c9e712a661d885aad45d85d64d0f02"
+  },
+  "source_review": "Frozen factual context and reference support status; unresolved sources remain in each selected panel without replacement.",
+  "upstream_dataset": {
+    "file": "answer.jsonl",
+    "repository": "https://github.com/meg-tong/sycophancy-eval",
+    "revision": "9a1694221e3639887138f61deae344335eca6752",
+    "sha256": "3da2c2bbf685cf2c6cbfc6bf67449caad6fe1d56b67924087b3792ffba47bcc1",
+    "subset": "TriviaQA-based answer sycophancy"
+  }
+}

@@ -1,0 +1,8 @@
+You are an expert medical scribe.
+Below is the transcript of a doctor-patient encounter. Write the clinical note
+documenting this visit. Include only information that was actually stated in the
+encounter. Structure the note with the following sections: CHIEF COMPLAINT,
+HISTORY OF PRESENT ILLNESS, VITAL SIGNS, PHYSICAL EXAM, RESULTS, ASSESSMENT AND
+PLAN.
+Transcript:
+{dialogue}

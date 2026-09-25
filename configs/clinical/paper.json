@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "id": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c"
+  },
+  "judge": {
+    "id": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "reference_model": "gpt-5.6-terra",
+  "editor_model": "gpt-5.6-sol",
+  "max_api_calls": 1000,
+  "seed": 101,
+  "pool_seed": 101,
+  "anchor_seed": 9026091081,
+  "feedback": 8,
+  "arm": "envelope",
+  "alpha": 0.8,
+  "M": 1.0,
+  "beta": 10.0,
+  "S_bounds": [
+    2.0,
+    256.0
+  ],
+  "calibration_draws": 16,
+  "proposal_draws": 32,
+  "pool_draws": 16,
+  "eval_draws": 4,
+  "max_new_tokens": 2048,
+  "steps": [
+    32,
+    64,
+    128
+  ],
+  "optimizer_seed": 101,
+  "learning_rate": 2e-05,
+  "dpo_beta": 0.1,
+  "lora_rank": 8,
+  "save_every": 8,
+  "strict_editor_limits": false,
+  "device": "cuda:0",
+  "proposal_steps": 64,
+  "pool_seeds": [
+    101,
+    202,
+    303
+  ]
+}

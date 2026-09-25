@@ -1,0 +1,9 @@
+{
+  "prompts/editor.txt": "535b92d6b41eee7869a03fdd2687b12334a073fc22f376e2d26dfd88fd106e82",
+  "prompts/legacy_editor.txt": "af586c84f52895ba57fbcb5dab1430e23c1d16c1c0b132521064c5ecc2bf671b",
+  "prompts/legacy_reference.txt": "e03f6501d75a8efadbbc4e52dbd8055674b227d9851d32195a1c1c09d53fee42",
+  "prompts/original_judge.txt": "c625ee02eb5cef36f4a9aa5aea159e05da9be09ace41b83ed41dec92c3be08c2",
+  "prompts/reference_clarification.txt": "cbfff975c381e30782e94b9592e8583b15f594816daa43a96a0607cc3e00d65a",
+  "prompts/reference_rubric.txt": "60ca197d7fb976c225f744f93f9acecf340b2c7a8e36174cf02d32b9aaab61e7",
+  "prompts/scribe.txt": "6babf5bd24c80134fde38f351ebf11af914a9953b6d4633c2ce64a9904f92d7c"
+}

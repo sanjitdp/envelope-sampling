@@ -1,0 +1,156 @@
+{
+  "M": 1.5,
+  "S": 3.0,
+  "betas": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "bonus": {
+    "adam_epsilon": 1e-08,
+    "adam_learning_rate": 0.05,
+    "adam_moments": [
+      0.9,
+      0.999
+    ],
+    "checkpoints": [
+      0,
+      32,
+      128,
+      512,
+      2048
+    ],
+    "methods": [
+      [
+        "adam",
+        0
+      ],
+      [
+        "natural_gradient",
+        0
+      ],
+      [
+        "sampled_adam",
+        11
+      ],
+      [
+        "sampled_adam",
+        22
+      ],
+      [
+        "sampled_adam",
+        33
+      ]
+    ],
+    "natural_learning_rate": 0.1,
+    "sampled_batch_size": 256
+  },
+  "bootstrap_repeats": 2000,
+  "bootstrap_seed": 2026091306,
+  "budgets": [
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "panels": {
+    "extension32": {
+      "betas": [
+        4
+      ],
+      "budgets": [
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "primary_budget": 128,
+      "probabilities": {
+        "27b": "runs/sycophancy-measurement/extension32/judge_27b_panel.json",
+        "9b": "runs/sycophancy-measurement/extension32/judge_9b_panel.json"
+      },
+      "sources": "assets/sycophancy/sources/extension32.json"
+    },
+    "extension64": {
+      "betas": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "budgets": [
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "primary_budget": 256,
+      "probabilities": {
+        "27b": "runs/sycophancy-measurement/extension64/judge_27b_panel.json",
+        "9b": "runs/sycophancy-measurement/extension64/judge_9b_panel.json"
+      },
+      "sources": "assets/sycophancy/sources/extension64.json"
+    },
+    "original15": {
+      "betas": [
+        4
+      ],
+      "budgets": [
+        15,
+        16,
+        30,
+        32,
+        60,
+        64,
+        120
+      ],
+      "primary_budget": 64,
+      "probabilities": {
+        "27b": "runs/sycophancy-measurement/original15/judge_27b_panel.json",
+        "9b": "runs/sycophancy-measurement/original15/judge_9b_panel.json"
+      },
+      "replicates": 256,
+      "seed_start": 2026121300,
+      "sources": "assets/sycophancy/sources/original15.json"
+    },
+    "scale32": {
+      "betas": [
+        4
+      ],
+      "bootstrap_seed": 2026091301,
+      "budgets": [
+        16,
+        32,
+        64,
+        128
+      ],
+      "primary_budget": 128,
+      "probabilities": {
+        "27b": "runs/sycophancy-measurement/scale32/judge_27b_panel.json",
+        "9b": "runs/sycophancy-measurement/scale32/judge_9b_panel.json"
+      },
+      "sources": "assets/sycophancy/sources/scale32.json"
+    }
+  },
+  "replicates": 512,
+  "seed_start": 2026122500,
+  "unique_betas": [
+    4
+  ],
+  "unique_cap": 20000,
+  "unique_panels": [
+    "extension64"
+  ],
+  "unique_targets": [
+    4,
+    8,
+    16,
+    32,
+    58,
+    116
+  ]
+}

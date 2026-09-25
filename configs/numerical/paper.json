@@ -1,0 +1,35 @@
+{
+  "regimes": [
+    "rare_equal",
+    "rare_heterogeneous"
+  ],
+  "sizes": [
+    5,
+    9,
+    17
+  ],
+  "data_seeds": [
+    1729,
+    2718,
+    31415
+  ],
+  "betas": [
+    0.5,
+    2.0,
+    6.0
+  ],
+  "radius_profiles": {
+    "tight": [
+      1.0,
+      1.0
+    ]
+  },
+  "feedback_repeats": 128,
+  "budgets": [
+    0,
+    8,
+    16,
+    32,
+    64
+  ]
+}

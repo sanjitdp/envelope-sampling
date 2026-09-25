@@ -1,0 +1,37 @@
+{
+  "description": "Optimizer-only controls: acquisition seed101, optimizer seeds404/505, base and envelope queries at 64 updates.",
+  "cells": [
+    {
+      "seed": 101,
+      "optimizer_seed": 404,
+      "arm": "base",
+      "steps": [
+        64
+      ]
+    },
+    {
+      "seed": 101,
+      "optimizer_seed": 404,
+      "arm": "envelope",
+      "steps": [
+        64
+      ]
+    },
+    {
+      "seed": 101,
+      "optimizer_seed": 505,
+      "arm": "base",
+      "steps": [
+        64
+      ]
+    },
+    {
+      "seed": 101,
+      "optimizer_seed": 505,
+      "arm": "envelope",
+      "steps": [
+        64
+      ]
+    }
+  ]
+}
