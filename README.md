@@ -1,10 +1,8 @@
-# Envelope sampling
+# How to post-train on a surrogate
 
-Code for **How to Post-Train on a Surrogate: Envelope Sampling Mitigates Reward Hacking**.
+Code for **How to post-train on a surrogate: Envelope sampling mitigates reward hacking**.
 
-This repository implements the experiments in the paper: clinical note generation, controlled factual sycophancy, finite-distribution simulations, and comparisons with direct proposal sampling and optimization of the envelope bonus. Parameters are configurable; the supplied configurations use the paper's settings.
-
-All implementation is in [`src/envelope_sampling`](src/envelope_sampling). The repository contains code, configurations, prompts, fixed factual inputs, and data split definitions. It contains no experiment results, measured probability panels, trained checkpoints, or API responses.
+This repository implements the experiments in the paper: clinical note generation, controlled factual sycophancy, finite-distribution simulations, and comparisons with direct proposal sampling and optimization of the envelope bonus. Parameters are configurable; the supplied configurations use the paper's settings. All implementation is in [`src/envelope_sampling`](src/envelope_sampling).
 
 ## Installation
 
